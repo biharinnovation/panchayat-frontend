@@ -13,7 +13,7 @@ const WhyChooseUs = () => {
 
         <div className="row mt-4">
           {/* Feature 1 */}
-          <div className="col-md-4">
+          <div className="col-md-4 mb-4">
             <div className="card feature-card">
               <div className="icon">
                 <FaCheckCircle size={50} />
@@ -27,7 +27,7 @@ const WhyChooseUs = () => {
           </div>
 
           {/* Feature 2 */}
-          <div className="col-md-4">
+          <div className="col-md-4 mb-4">
             <div className="card feature-card">
               <div className="icon">
                 <FaCheckCircle size={50} />
@@ -41,7 +41,7 @@ const WhyChooseUs = () => {
           </div>
 
           {/* Feature 3 */}
-          <div className="col-md-4">
+          <div className="col-md-4 mb-4">
             <div className="card feature-card">
               <div className="icon">
                 <FaCheckCircle size={50} />
