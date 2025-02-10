@@ -2,7 +2,7 @@ import React from "react";
 
 const AboutUs = () => {
     return (
-        <section className="container py-5">
+        <section className="container-fluid py-5">
             <div className="row align-items-center">
                 {/* Left Side: Image */}
                 <div className="col-md-6">
