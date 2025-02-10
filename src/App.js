@@ -6,16 +6,22 @@ import Carousel from "./components/Carosoul";
 import Navbar from "./components/Navbar";
 import AboutUs from "./components/aboutUs";
 import Counter from "./components/counter";
+import ServicesSection from "./components/Services";
+import ImportantLinks from "./components/ImportantLink";
+import VillageAchievements from "./components/VillageAchivement";
 
 function App() {
-  return (
-    <div className="App">
-      <Navbar />
-      <Carousel />
-      <AboutUs />
-      <Counter />
-    </div>
-  );
+    return (
+        <div className="App">
+            <Navbar />
+            <Carousel />
+            <AboutUs />
+            <Counter />
+            <ServicesSection />
+            <ImportantLinks />
+            <VillageAchievements />
+        </div>
+    );
 }
 
 export default App;

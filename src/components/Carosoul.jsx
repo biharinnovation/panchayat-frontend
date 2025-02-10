@@ -65,7 +65,7 @@ const Carousel = () => {
     setInterval(() => {
         // Move to the next slide
         document.querySelector(".arrow-next").click();
-    }, 10000);
+    }, 7000);
 
     return (
         <div className="full-width-carousel">
