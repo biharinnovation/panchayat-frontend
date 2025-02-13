@@ -15,23 +15,32 @@ import InformationBoard from "./components/important";
 import FAQ from "./components/faq";
 import Footer from "./components/footer";
 
+import LoginFaq from "./components/loginFaq";
+import StaffLogin from "./components/staffLogin";
+import WardMembersTable from "./components/wardMemberTable";
+
+import ContactUs from "./components/contactUs";
 function App() {
-    return (
-        <div className="App">
-            <Navbar />
-            <Carousel />
-            <AboutUs />
-            <Counter />
-            <ServicesSection />
-            <ImportantLinks />
-            <WhyChooseUs />
-            <VillageAchievements />
-            <GridComponent />
-            <InformationBoard />
-            <FAQ />
-            <Footer />
-        </div>
-    );
+  return (
+    <div className="App">
+      <Navbar />
+      <Carousel />
+      <AboutUs />
+      <Counter />
+      <ServicesSection />
+      <ImportantLinks />
+      <WhyChooseUs />
+      <VillageAchievements />
+      <GridComponent />
+      <InformationBoard />
+      <FAQ />
+      <LoginFaq />
+      <StaffLogin />
+      <WardMembersTable />
+      <ContactUs />
+      <Footer />
+    </div>
+  );
 }
 
 export default App;
