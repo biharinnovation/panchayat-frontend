@@ -26,18 +26,13 @@ const Navbar = () => {
                             </a>
                         </li>
                         <li className="nav-item">
-                            <a className="nav-link" href="/">
-                                About
+                            <a className="nav-link" href="/aim">
+                                Aim
                             </a>
                         </li>
                         <li className="nav-item">
-                            <a className="nav-link" href="/">
-                                Services
-                            </a>
-                        </li>
-                        <li className="nav-item">
-                            <a className="nav-link" href="/">
-                                Contact
+                            <a className="nav-link" href="/gallery">
+                                Gallery
                             </a>
                         </li>
                     </ul>
