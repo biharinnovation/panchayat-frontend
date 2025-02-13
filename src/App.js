@@ -14,18 +14,22 @@ import WardMembersTable from "./components/wardMemberTable";
 
 import ContactUs from "./components/contactUs";
 function App() {
-  return (
-    <div className="App">
-      <Router>
-        <Navbar />
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/aim" element={<VillagePage />} />
-          <Route path="/gallery" element={<PhotoGallery />} />
-        </Routes>
-      </Router>
-    </div>
-  );
+    return (
+        <div className="App">
+            <Router>
+                <Navbar />
+                <Routes>
+                    <Route path="/" element={<Home />} />
+                    <Route path="/aim" element={<VillagePage />} />
+                    <Route path="/gallery" element={<PhotoGallery />} />
+                    <Route path="/login" element={<LoginFaq />} />
+                    <Route path="/staff" element={<StaffLogin />} />
+                    <Route path="/ward" element={<WardMembersTable />} />
+                    <Route path="/contact" element={<ContactUs />} />
+                </Routes>
+            </Router>
+        </div>
+    );
 }
 
 export default App;
